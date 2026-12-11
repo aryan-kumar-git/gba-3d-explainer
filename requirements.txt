@@ -1,0 +1,5 @@
+numpy
+scipy
+soundfile
+Pillow
+playwright   # storyboard PDF and SVG -> PNG (uses installed Chrome: channel='chrome')

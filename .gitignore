@@ -1,0 +1,17 @@
+__pycache__/
+.DS_Store
+# generated / large / personal media (not in the repo)
+frames/
+render/
+tmp/
+work/
+audio/
+avatar/export/
+avatar/*.ai
+assets/fonts/
+assets/hdri/
+assets/music/
+assets/sfx/
+*.mp4
+*.wav
+*.m4a

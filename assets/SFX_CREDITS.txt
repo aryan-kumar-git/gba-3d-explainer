@@ -1,0 +1,18 @@
+All files are CC0 (public domain), sourced via Openverse from Freesound. Trimmed and loudness-normalised (-16 LUFS, -1 dBTP), 48 kHz stereo.
+whoosh_fast.wav | CC0 | https://cdn.freesound.org/previews/60/60026_71257-hq.mp3
+whoosh_swipe.wav | CC0 | https://cdn.freesound.org/previews/60/60007_71257-hq.mp3
+whoosh_deep.wav | CC0 | https://cdn.freesound.org/previews/351/351256_2247456-hq.mp3
+whoosh_space.wav | CC0 | https://cdn.freesound.org/previews/220/220191_4100837-hq.mp3
+pop_1.wav | CC0 | https://cdn.freesound.org/previews/244/244654_3624044-hq.mp3
+pop_2.wav | CC0 | https://cdn.freesound.org/previews/244/244657_3624044-hq.mp3
+pop_tiny.wav | CC0 | https://cdn.freesound.org/previews/244/244652_3624044-hq.mp3
+click_double.wav | CC0 | https://cdn.freesound.org/previews/534/534104_11830391-hq.mp3
+riser_2s.wav | CC0 | https://cdn.freesound.org/previews/561/561207_10825267-hq.mp3
+impact_boom.wav | CC0 | https://cdn.freesound.org/previews/535/535592_9015615-hq.mp3
+impact_hit.wav | CC0 | https://cdn.freesound.org/previews/172/172779_2430808-hq.mp3
+shutter.wav | CC0 | https://cdn.freesound.org/previews/213/213180_3635427-hq.mp3
+ding.wav | CC0 | https://cdn.freesound.org/previews/241/241288_3624044-hq.mp3
+wrong_buzz_short.wav | CC0 | https://cdn.freesound.org/previews/650/650842_11771918-hq.mp3
+wrong_answer.wav | CC0 | https://cdn.freesound.org/previews/648/648462_11771918-hq.mp3
+cash_register.wav | CC0 | https://cdn.freesound.org/previews/721/721774_15555277-hq.mp3
+type_key.wav | CC0 | https://cdn.freesound.org/previews/380/380137_3249786-hq.mp3
