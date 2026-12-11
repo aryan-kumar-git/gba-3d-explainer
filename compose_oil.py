@@ -43,7 +43,7 @@ CARDS = {
 }
 RULES = [('HIGHWAY ZYADA', 'BOOKLET WALA NUMBER', 59.45), ('CITY TRAFFIC ZYADA', 'USKA AADHA', 62.63), ('HAR MAHINE', 'DIPSTICK CHECK', 65.12)]
 LABEL_TIMES = {'O09': {'TRAFFIC JAM': 35.28, 'CHHOTE TRIPS': 36.45, 'DHOOL': 37.37, 'GARMI': 38.0},
-               'O10': {'BOOKLET': 40.7, 'CITY': 41.0}, 'O16': {'MAX': 66.63, 'MIN': 66.63}, 'O05': {},
+               'O10': {'BOOKLET': 40.7, 'CITY': 41.6}, 'O16': {'MAX': 66.63, 'MIN': 66.63}, 'O05': {},
                'O04': {'GANDAGI': 14.4}}
 
 # ------------------------------------------------------------------ helpers
@@ -306,8 +306,8 @@ def frame(t, chunks, plates=None):
         papa_panel(img, t, s + 0.15, 'point' if sid == 'O01' else 'proud', sid)
         if sid == 'O11' and t >= 48.61:
             b = pill("'KAALA = BADLO'", F('Anton-Regular.ttf', 54), fg=WHITE, bg=RED + (235,), outline=None, padx=40, pady=12)
-            pop(img, b, W / 2 + 160, 470, t, 48.61)
-            lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); cross(ImageDraw.Draw(lay), W / 2 + 160 + b.width / 2 + 40, 470, 28, RED + (255,), 12)
+            pop(img, b, W / 2 + 190, 860, t, 48.61)   # clear space right of the Papa card, off the VS numbers
+            lay = Image.new('RGBA', img.size, (0, 0, 0, 0)); cross(ImageDraw.Draw(lay), W / 2 + 190 + b.width / 2 + 40, 860, 28, RED + (255,), 12)
             if t >= 48.8: img.alpha_composite(lay)
     if sid == 'O03': myth_stamp(img, t, 12.96)
     if sid == 'O05': o05_marks(img, t, plates)
